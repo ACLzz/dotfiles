@@ -41,14 +41,14 @@ end
 vim.cmd("set number")
 vim.cmd("set relativenumber")
 require("plugins.floating-input")
+require("plugins.floating-hints")
 require("plugins.nvim-treesitter-context")
-require("plugins.everforest")
+require("plugins.zenbones")
 
 -- behaviours
 require("autocmd")
 
 -- plugins configuration
--- require("plugins.coq")
 require("plugins.blink")
 require("plugins.lsp")
 require("plugins.chad")

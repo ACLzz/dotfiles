@@ -20,7 +20,7 @@ rustaceanvim = "9.2.2"
 
 [plugins.coq]
 git = "ms-jpq/coq_nvim"
-rev = "83580b587f6fc50568ec61ae79e18762fcf35c17"
+rev = "595543d937d9efdf3268884d5390726e9f17dd32"
 branch = "coq"
 
 [plugins.chad]
@@ -108,3 +108,11 @@ rev = "v1.0.0"
 [plugins.nvim-ufo]
 git = "kevinhwang91/nvim-ufo"
 rev = "v1.5.0"
+
+[plugins."zenbones.nvim"]
+git = "zenbones-theme/zenbones.nvim"
+rev = "v4.12.0"
+
+[plugins."lush.nvim"]
+git = "rktjmp/lush.nvim"
+rev = "9c60ec2279d62487d942ce095e49006af28eed6e"

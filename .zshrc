@@ -35,6 +35,7 @@ alias reboot="sudo reboot"
 alias oculante="setsid oculante $@"
 alias mount="sudo mount -o uid=1000,gid=1000"
 alias umount="sudo umount"
+alias rpi="~/.local/bin/rpi_manager.sh"
 
 # unnecessary helpers :)
 _REMINDER_FILEPATH="~/Music/reminder.ogg"

@@ -35,6 +35,7 @@ end
 
 bind('<f1>', ':lua vim.diagnostic.open_float()<cr>')
 bind('<f2>', ':lua vim.lsp.buf.rename()<cr>')
+bind('<f3>', ':lua show_hints()<cr>')
 bind('<Leader>/', ':lua FzfLua.live_grep()<cr>')
 bind('grr', ':lua FzfLua.lsp_references()<cr>')
 bind('gri', ':lua FzfLua.lsp_implementations()<cr>')
